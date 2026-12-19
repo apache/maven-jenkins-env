@@ -71,7 +71,7 @@ class jenkinsEnv implements Serializable {
                 return '4.0.0-rc-7'
             case '3.x.x':
             case '3.9.x':
-                return '3.9.12'
+                return '3.9.16'
             case ~/^3\.8\.x$/:
                 return '3.8.8'
             case ~/^3\.6\.[x3]$/:
