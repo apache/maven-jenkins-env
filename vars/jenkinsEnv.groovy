@@ -68,7 +68,7 @@ class jenkinsEnv implements Serializable {
     def mvnVersionFromPattern(String version) {
         switch (version) {
             case '4.0.x':
-                return '4.0.0-rc-6'
+                return '4.0.0-rc-7'
             case '3.x.x':
             case '3.9.x':
                 return '3.9.12'
